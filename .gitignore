@@ -1,0 +1,23 @@
+# standard
+.standards/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.cloakbrowser/
+.fast/
+fast/target/
+*.replay.json
+*.safetensors
+*.pth
+*.blend
+*.mp4
+*.mov
+node_modules/
+dist/
+.cache/
+coverage/
+.vite/
